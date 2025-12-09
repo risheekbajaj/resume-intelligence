@@ -1,0 +1,13 @@
+streamlit
+pandas
+pdfplumber
+scikit-learn
+plotly
+fpdf
+textstat
+spacy
+textblob
+wordcloud
+matplotlib
+nltk
+requests
